@@ -1,0 +1,67 @@
+{
+  "start": "09:00",
+  "needsAssistance": true,
+  "minSurface": 50,
+  "items": [
+    {
+      "name": "Hotel → Central Station (taxi)",
+      "travelMin": 18,
+      "stayMin": 20,
+      "distanceM": 2400,
+      "stepFree": true,
+      "elevator": false,
+      "surface": 90,
+      "assistanceLeadH": 24
+    },
+    {
+      "name": "Central Station platform (lift)",
+      "travelMin": 6,
+      "stayMin": 15,
+      "distanceM": 180,
+      "stepFree": true,
+      "elevator": true,
+      "surface": 95,
+      "assistanceLeadH": 24
+    },
+    {
+      "name": "Train to Riverside",
+      "travelMin": 42,
+      "stayMin": 10,
+      "distanceM": 28000,
+      "stepFree": true,
+      "elevator": false,
+      "surface": 88,
+      "assistanceLeadH": 48
+    },
+    {
+      "name": "Riverside old town (cobbles)",
+      "travelMin": 16,
+      "stayMin": 30,
+      "distanceM": 650,
+      "stepFree": true,
+      "elevator": false,
+      "surface": 38,
+      "assistanceLeadH": 0
+    },
+    {
+      "name": "Museum entrance stairs",
+      "travelMin": 8,
+      "stayMin": 45,
+      "distanceM": 120,
+      "stepFree": false,
+      "elevator": false,
+      "surface": 70,
+      "assistanceLeadH": 0
+    },
+    {
+      "name": "Accessible bus to hotel",
+      "travelMin": 22,
+      "stayMin": 5,
+      "distanceM": 3100,
+      "stepFree": true,
+      "elevator": false,
+      "surface": 85,
+      "assistanceLeadH": 12
+    }
+  ]
+}
